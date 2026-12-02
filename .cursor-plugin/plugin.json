@@ -1,0 +1,16 @@
+{
+  "name": "opai",
+  "displayName": "OPAI",
+  "version": "0.1.0",
+  "description": "Connect OPAI, the multi-company ERP for workforce-intensive businesses, to your AI assistant through MCP (OAuth 2.1, Streamable HTTP).",
+  "author": {
+    "name": "Gard SpA",
+    "email": "soporte@opai.cl"
+  },
+  "homepage": "https://app.opai.cl/docs/mcp",
+  "repository": "https://github.com/opai-cl/opai-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "erp", "oauth", "chile", "workforce", "quotes", "invoicing"],
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json"
+}

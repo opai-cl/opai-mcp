@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "opai": {
+      "type": "http",
+      "url": "https://app.opai.cl/api/mcp"
+    }
+  }
+}
